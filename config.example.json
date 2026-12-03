@@ -1,0 +1,9 @@
+{
+  "max_servers": 100,
+  "max_workers": 12,
+  "connect_timeout_sec": 4,
+  "min_score": 0,
+  "countries": [],
+  "require_reachable": true,
+  "branch": "main"
+}
